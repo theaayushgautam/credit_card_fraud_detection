@@ -128,3 +128,5 @@ Because the dataset is imbalanced, I focused on:
 1. Install requirements:
    ```bash
    pip install pandas numpy scikit-learn imbalanced-learn matplotlib seaborn
+
+2. Run each cell one by one in the order and go through comments written on it.   
