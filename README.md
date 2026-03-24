@@ -6,6 +6,7 @@ This project builds a Machine Learning system to detect **fraudulent credit card
 
 ## 📌 Dataset
 - Source: Kaggle Credit Card Fraud dataset (PCA-transformed features)
+- Link to download the dataset : https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud?resource=download
 - Features:
   - `V1` to `V28` → PCA components (anonymized)
   - `Amount` → transaction amount (scaled)
